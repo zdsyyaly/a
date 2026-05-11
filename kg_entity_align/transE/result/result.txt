@@ -1,0 +1,4 @@
+entity hits@3: 0.277
+entity hits@5: 0.355
+entity hits@10: 0.465
+entity mean_rank: 89.4077306733167

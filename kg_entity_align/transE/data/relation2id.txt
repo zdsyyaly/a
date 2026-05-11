@@ -1,0 +1,126 @@
+disease/imaging test/test	0
+disease/differential diagnosis/disease	1
+disease/site/site	2
+disease/etiology/sociology	3
+disease/mortality/epidemiology	4
+disease/prevention/other	5
+disease/pharmacotherapy/drug	6
+disease/synonym/disease	7
+disease/related (causing)/disease	8
+disease/radiotherapy/other treatment	9
+disease/post-treatment symptom/symptom	10
+disease/clinical manifestation/symptom	11
+disease/pathological type/disease	12
+disease/histological examination/test	13
+disease/related (transformed)/disease	14
+disease/laboratory test/test	15
+disease/complication/disease	16
+test/synonym/test	17
+disease/migration site/site	18
+disease/epidemiology/population	19
+disease/risk factor/sociology	20
+disease/causative relationship/disease	21
+disease/transformation relationship/disease	22
+disease/auxiliary treatment/other treatment	23
+disease/auxiliary examination/test	24
+disease/adjuvant therapy/other treatment	25
+disease/epidemiology/incidence	26
+disease/endemic area/epidemiology	27
+drug/synonym/drug	28
+disease/clinical manifestation/disease	29
+disease/risk assessment factor/sociology	30
+disease/related (conversion)/disease	31
+disease/age of onset/epidemiology	32
+disease/multigroup/epidemiology	33
+disease/surgical treatment/surgical treatment	34
+disease/prevalence/epidemiology	35
+disease/vertical transmission/epidemiology	36
+disease/department/other	37
+disease/surgical treatment/surgery	38
+disease/multiple population/epidemiology	39
+disease/incidence/epidemiology	40
+disease/related (symptom)/disease	41
+disease/gender tendency/epidemiology	42
+disease/screening/test	43
+disease/pharmacotherapy/other treatment	44
+disease/endoscopy/test	45
+disease/metastatic site/site	46
+disease/prevailing group/epidemiology	47
+disease/sex tendency/epidemiology	48
+disease/supportive treatment/other treatment	49
+disease/related (caused by)/disease	50
+disease/related (transformation)/disease	51
+disease/epidemiology/multiple population	52
+disease/endoscopic test/test	53
+sociology/synonym/sociology	54
+disease/histopathological test/test	55
+disease/affected population/epidemiology	56
+disease/history/sociology	57
+disease/adjunctive therapy/other treatment	58
+disease/related/disease	59
+disease/region/epidemiology	60
+disease/age of onset/site	61
+disease/surgery/surgery	62
+disease/histopathological examination/test	63
+disease/prognosis/prognosis	64
+other treatment/synonym/other treatment	65
+disease/pathological examination/examination	66
+disease/adjunctive treatment/other treatment	67
+disease/epidemiology/multiple groups	68
+disease/other treatment/treatment	69
+disease/surgery/treatment	70
+disease/etiology/disease	71
+disease/epidemiology/multigroup	72
+疾病/鉴别诊断/疾病	73
+疾病/临床表现/症状	74
+疾病/风险评估因素/社会学	75
+疾病/药物治疗/药物	76
+疾病/并发症/疾病	77
+检查/同义词/检查	78
+疾病/影像学检查/检查	79
+疾病/病因/社会学	80
+疾病/辅助治疗/其他治疗	81
+疾病/同义词/疾病	82
+疾病/遗传因素/社会学	83
+疾病/发病机制/社会学	84
+疾病/辅助检查/检查	85
+疾病/发病年龄/流行病学	86
+疾病/病理分型/疾病	87
+疾病/多发群体/流行病学	88
+疾病/实验室检查/检查	89
+疾病/传播途径/流行病学	90
+疾病/预后状况/预后	91
+疾病/预防/其他	92
+疾病/高危因素/社会学	93
+社会学/同义词/社会学	94
+疾病/相关（导致）/疾病	95
+疾病/发病部位/部位	96
+疾病/发病率/流行病学	97
+疾病/外侵部位/部位	98
+疾病/转移部位/部位	99
+疾病/化疗/其他治疗	100
+疾病/筛查/检查	101
+疾病/手术治疗/手术治疗	102
+疾病/多发季节/流行病学	103
+疾病/放射治疗/其他治疗	104
+疾病/内窥镜检查/检查	105
+疾病/组织学检查/检查	106
+药物/同义词/药物	107
+疾病/阶段/其他	108
+疾病/相关（症状）/疾病	109
+疾病/相关（转化）/疾病	110
+疾病/就诊科室/其他	111
+疾病/病史/社会学	112
+疾病/死亡率/流行病学	113
+疾病/病理生理/社会学	114
+手术治疗/同义词/手术治疗	115
+疾病/发病性别倾向/流行病学	116
+疾病/多发地区/流行病学	117
+症状/同义词/症状	118
+其他/同义词/其他	119
+疾病/预后生存率/预后	120
+其他治疗/同义词/其他治疗	121
+疾病/治疗后症状/症状	122
+部位/同义词/部位	123
+疾病/侵及周围组织转移的症状/症状	124
+流行病学/同义词/流行病学	125
